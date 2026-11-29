@@ -1,0 +1,141 @@
+/* My brand colours: Cloud, Lavender Mist, Lilac Gray, Graphite, Terracotta. */
+:root {
+  --cloud: #f4f2ec;
+  --lavender: #e4e1ec;
+  --lilac: #b9b3c7;
+  --graphite: #33323a;
+  --terracotta: #b25b3e;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--cloud);
+  color: var(--graphite);
+  font-family: var(--font-body), system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-headings), Georgia, serif;
+  line-height: 1.2;
+}
+
+h1 { font-size: 2.5rem; }
+a { color: var(--terracotta); }
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1rem 4rem;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: var(--lavender);
+  border-bottom: 1px solid var(--lilac);
+}
+
+.navbar nav a {
+  margin-left: 1.5rem;
+  color: var(--graphite);
+  text-decoration: none;
+}
+
+.navbar nav a:hover { color: var(--terracotta); }
+
+.logo {
+  font-family: var(--font-headings), Georgia, serif;
+  font-size: 1.5rem;
+  color: var(--graphite);
+  text-decoration: none;
+}
+
+.footer {
+  text-align: center;
+  padding: 2rem;
+  background: var(--lavender);
+  border-top: 1px solid var(--lilac);
+}
+
+.hero { padding: 3rem 0; }
+.hero h1 { font-size: 3.5rem; margin: 0; }
+.eyebrow { color: var(--terracotta); margin-bottom: 0; }
+
+.buttons { display: flex; gap: 1rem; margin-top: 1.5rem; }
+
+.button {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  background: var(--terracotta);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.button-outline {
+  background: transparent;
+  color: var(--terracotta);
+  border: 1px solid var(--terracotta);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--lilac);
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.tag { color: var(--terracotta); font-size: 0.9rem; }
+
+.filters { display: flex; gap: 0.5rem; margin: 1rem 0; }
+
+.filters button {
+  padding: 0.4rem 1rem;
+  background: var(--lavender);
+  border: 1px solid var(--lilac);
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.filters button.active {
+  background: var(--terracotta);
+  color: #fff;
+  border-color: var(--terracotta);
+}
+
+.now {
+  margin-top: 3rem;
+  padding: 1.5rem;
+  background: var(--lavender);
+  border-radius: 8px;
+}
+
+.form label { display: block; margin-bottom: 1rem; }
+
+.form input,
+.form textarea {
+  display: block;
+  width: 100%;
+  margin-top: 0.3rem;
+  padding: 0.6rem;
+  border: 1px solid var(--lilac);
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.error { color: var(--terracotta); }

@@ -24,6 +24,12 @@ Each project is a small, beginner-friendly React app built with Vite. Open a fol
 | [BudgetBuddy](./budget-buddy) | Monthly budgets per category with spending tracking |
 | [QuizForge](./quiz-forge) | Make your own quizzes, take them, and review your score |
 
+### Next.js project
+
+| Project | What it does |
+| --- | --- |
+| [my-portfolio](./my-portfolio) | My personal portfolio website, built with Next.js |
+
 To run any project:
 
 ```bash
